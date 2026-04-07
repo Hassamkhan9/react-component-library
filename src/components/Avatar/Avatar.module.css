@@ -1,0 +1,41 @@
+.wrapper { position: relative; display: inline-flex; flex-shrink: 0; }
+
+.img, .initials {
+  border-radius: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: var(--font-weight-bold);
+  user-select: none;
+}
+
+.xs  { width: 24px;  height: 24px;  font-size: 9px; }
+.sm  { width: 32px;  height: 32px;  font-size: 12px; }
+.md  { width: 40px;  height: 40px;  font-size: 15px; }
+.lg  { width: 56px;  height: 56px;  font-size: 20px; }
+.xl  { width: 72px;  height: 72px;  font-size: 26px; }
+
+.status {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  border-radius: 50%;
+  border: 2px solid white;
+}
+
+.xs  .status { width: 7px;  height: 7px; }
+.sm  .status { width: 9px;  height: 9px; }
+.md  .status { width: 11px; height: 11px; }
+.lg  .status { width: 14px; height: 14px; }
+.xl  .status { width: 18px; height: 18px; }
+
+.status_online  { background: var(--color-success); }
+.status_offline { background: var(--color-neutral-500); }
+.status_away    { background: var(--color-warning); }

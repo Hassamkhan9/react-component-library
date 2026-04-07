@@ -1,0 +1,90 @@
+.navbar {
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-neutral-200);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-lg);
+  height: 60px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-lg);
+}
+
+.logo { flex-shrink: 0; display: flex; align-items: center; }
+
+.links {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: var(--space-xs);
+  flex: 1;
+}
+
+.link {
+  display: block;
+  padding: 6px 12px;
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-neutral-800);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+  transition: background var(--transition-fast), color var(--transition-fast);
+}
+.link:hover { background: var(--color-neutral-50); color: var(--color-primary); }
+
+.rightContent { margin-left: auto; display: flex; align-items: center; gap: var(--space-sm); }
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 6px;
+  margin-left: auto;
+}
+
+.bar {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--color-neutral-800);
+  border-radius: 2px;
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+.barOpen1 { transform: translateY(7px) rotate(45deg); }
+.barOpen2 { opacity: 0; }
+.barOpen3 { transform: translateY(-7px) rotate(-45deg); }
+
+.mobileMenu {
+  border-top: 1px solid var(--color-neutral-200);
+  padding: var(--space-sm) var(--space-md) var(--space-md);
+}
+
+.mobileLinks { list-style: none; margin: 0; padding: 0; }
+
+.mobileLink {
+  display: block;
+  padding: 10px var(--space-sm);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-neutral-800);
+  text-decoration: none;
+  border-radius: var(--radius-md);
+}
+.mobileLink:hover { background: var(--color-neutral-50); }
+
+.mobileRight { margin-top: var(--space-sm); padding-top: var(--space-sm); border-top: 1px solid var(--color-neutral-200); }
+
+@media (max-width: 768px) {
+  .links, .rightContent { display: none; }
+  .hamburger { display: flex; }
+}

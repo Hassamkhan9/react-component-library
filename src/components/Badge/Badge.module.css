@@ -1,0 +1,43 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  border-radius: var(--radius-full);
+  font-weight: var(--font-weight-medium);
+  white-space: nowrap;
+}
+
+.sm { font-size: var(--font-size-xs); padding: 2px 8px; }
+.md { font-size: var(--font-size-xs); padding: 4px 10px; }
+
+.success  { background: var(--color-success-light);  color: var(--color-success-dark); }
+.warning  { background: var(--color-warning-light);  color: var(--color-warning-dark); }
+.danger   { background: var(--color-danger-light);   color: var(--color-danger-dark); }
+.info     { background: var(--color-info-light);     color: var(--color-info-dark); }
+.neutral  { background: var(--color-neutral-50);     color: var(--color-neutral-800); }
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+.dot.success { background: var(--color-success); }
+.dot.warning { background: var(--color-warning); }
+.dot.danger  { background: var(--color-danger); }
+.dot.info    { background: var(--color-info); }
+.dot.neutral { background: var(--color-neutral-500); }
+
+.remove {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  color: inherit;
+  opacity: 0.7;
+  transition: opacity var(--transition-fast);
+  margin-left: 2px;
+}
+.remove:hover { opacity: 1; }
