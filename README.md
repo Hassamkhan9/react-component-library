@@ -4,7 +4,7 @@ A production-ready UI component library built with React, TypeScript, and CSS Mo
 
 ---
 
-**[Live Storybook]((https://69d55099e2d7b6f1e9478981-mdhvbvkdoz.chromatic.com/))** &nbsp;·&nbsp; **[Demo App](https://your-demo-url.vercel.app)**
+**[Live Storybook](https://69d55099e2d7b6f1e9478981-mdhvbvkdoz.chromatic.com/)** &nbsp;·&nbsp; **[Demo App](https://your-demo-url.vercel.app)**
 
 ---
 
